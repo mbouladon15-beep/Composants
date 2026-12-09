@@ -1,0 +1,8 @@
+*{
+    box-Sizing: border-box;
+}
+
+.btn{
+    display: inline-block;
+    padding: 16px 32px;
+    text-decoration: none
